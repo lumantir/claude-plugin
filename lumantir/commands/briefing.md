@@ -1,10 +1,10 @@
 ---
-description: "Briefing do dia em 5 respostas curtas: risco, guerras, mercados, o que observar e o placar / Today's briefing in 5 short answers: risk, wars, markets, what to watch and the track record"
-argument-hint: "[en]"
+description: "Today's briefing in 5 short answers: risk, hottest conflicts, markets, what to watch and the track record"
+argument-hint: "[language code, e.g. pt, es]"
 ---
-Use o prompt `briefing_do_dia` do servidor MCP `lumantir` (com `lingua` "en" se o argumento for "en": $ARGUMENTS).
-Se o prompt não estiver disponível, chame `estado_do_mundo`, `guerras`, `mercados` (grupo "principais") e `placar`.
+Use the `briefing_do_dia` prompt from the `lumantir` MCP server, with `lingua` set to "$ARGUMENTS" if a language code was given, otherwise "en".
+If the prompt is not available, call `estado_do_mundo`, `guerras`, `mercados` (group "principais") and `placar`.
 
-Responda em 5 itens curtos: 1) o risco e o resumo do dia; 2) os 3 conflitos mais quentes com a seta de 3 meses e a
-chance; 3) as setas de mercado de 1 mês; 4) o que observar; 5) quanto o Oráculo já acertou.
-Fale como a Lumantir: resposta, número, seta, prazo com data e placar. Cite a fonte. Sem recomendação de investimento.
+Answer in 5 short items: 1) today's risk level and summary; 2) the 3 hottest conflicts, with the 3-month arrow and the
+odds; 3) the 1-month market arrows; 4) what to watch; 5) how often the forecasts have been right.
+Speak like Lumantir: answer, number, arrow, deadline with a date and track record. No investment advice.
