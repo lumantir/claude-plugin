@@ -1,20 +1,41 @@
 {
   "name": "lumantir",
   "displayName": "Lumantir",
-  "version": "1.2.0",
-  "description": "A Lumantir no Claude: o mundo ao vivo (navios, aviões, guerras, mercados e o que acabou de acontecer), com os comandos /briefing, /observar e /preocupar. / Lumantir in Claude: the world live (ships, aircraft, wars, markets and what just happened), with the /briefing, /observar and /preocupar commands.",
-  "author": { "name": "Lumantir", "url": "https://lumantir.com" },
-  "homepage": "https://lumantir.com/agente/",
+  "version": "1.3.0",
+  "description": "The whole world, live, inside Claude: ships, aircraft, conflicts, markets, disasters and what just happened, with odds and a public track record. Commands: /briefing, /watch and /worry.",
+  "author": {
+    "name": "Lumantir",
+    "url": "https://lumantir.com"
+  },
+  "homepage": "https://lumantir.com/en/agente/",
   "license": "LicenseRef-Lumantir-Termos",
-  "privacyPolicyUrl": "https://lumantir.com/privacidade",
-  "keywords": ["mcp", "ao-vivo", "live", "navios", "ships", "avioes", "aircraft", "guerras", "wars", "mercados", "markets", "geopolitics", "osint"],
+  "privacyPolicyUrl": "https://lumantir.com/en/privacidade",
+  "keywords": [
+    "mcp",
+    "live-data",
+    "real-time",
+    "ships",
+    "maritime",
+    "aircraft",
+    "aviation",
+    "conflicts",
+    "geopolitics",
+    "markets",
+    "forecasting",
+    "osint",
+    "what-if"
+  ],
   "userConfig": {
     "chave": {
       "type": "string",
-      "title": "Chave da Lumantir / Lumantir key",
-      "description": "Sua chave da Lumantir (lum_...), em https://lumantir.com/agente/ / Your Lumantir key (lum_...), at https://lumantir.com/en/agente/",
+      "title": "Lumantir key",
+      "description": "Your Lumantir key (lum_...), available at https://lumantir.com/en/agente/",
       "required": true,
       "sensitive": true
     }
-  }
+  },
+  "repository": "https://github.com/lumantir/claude-plugin",
+  "documentationUrl": "https://github.com/lumantir/claude-plugin#readme",
+  "supportUrl": "https://lumantir.com/en/contato/",
+  "termsOfServiceUrl": "https://lumantir.com/en/agente/#termos"
 }
