@@ -1,0 +1,20 @@
+{
+  "name": "lumantir",
+  "displayName": "Lumantir",
+  "version": "1.2.0",
+  "description": "A Lumantir no Claude: o mundo ao vivo (navios, aviões, guerras, mercados e o que acabou de acontecer), com os comandos /briefing, /observar e /preocupar. / Lumantir in Claude: the world live (ships, aircraft, wars, markets and what just happened), with the /briefing, /observar and /preocupar commands.",
+  "author": { "name": "Lumantir", "url": "https://lumantir.com" },
+  "homepage": "https://lumantir.com/agente/",
+  "license": "LicenseRef-Lumantir-Termos",
+  "privacyPolicyUrl": "https://lumantir.com/privacidade",
+  "keywords": ["mcp", "ao-vivo", "live", "navios", "ships", "avioes", "aircraft", "guerras", "wars", "mercados", "markets", "geopolitics", "osint"],
+  "userConfig": {
+    "chave": {
+      "type": "string",
+      "title": "Chave da Lumantir / Lumantir key",
+      "description": "Sua chave da Lumantir (lum_...), em https://lumantir.com/agente/ / Your Lumantir key (lum_...), at https://lumantir.com/en/agente/",
+      "required": true,
+      "sensitive": true
+    }
+  }
+}
