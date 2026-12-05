@@ -1,0 +1,9 @@
+{
+  "mcpServers": {
+    "lumantir": {
+      "type": "http",
+      "url": "https://lumantir.com/mcp",
+      "headers": { "Authorization": "Bearer ${user_config.chave}" }
+    }
+  }
+}
