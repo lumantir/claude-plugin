@@ -1,12 +1,15 @@
 {
   "name": "lumantir",
-  "description": "A Lumantir no Claude Code / Lumantir for Claude Code",
-  "owner": { "name": "Lumantir", "url": "https://lumantir.com" },
+  "description": "Lumantir for Claude",
+  "owner": {
+    "name": "Lumantir",
+    "url": "https://lumantir.com"
+  },
   "plugins": [
     {
       "name": "lumantir",
       "source": "./lumantir",
-      "description": "O mundo ao vivo no Claude: navios, aviões, guerras, mercados e eventos, com /briefing, /observar e /preocupar. / The world live in Claude: ships, aircraft, wars, markets and events, with /briefing, /observar and /preocupar."
+      "description": "The whole world, live, inside Claude: ships, aircraft, conflicts, markets and events, with /briefing, /watch and /worry."
     }
   ]
 }
