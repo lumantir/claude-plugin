@@ -1,3 +1,5 @@
+<p align="center"><img src="lumantir/.claude-plugin/icon.png" width="110" alt="Lumantir"></p>
+
 # Lumantir para o Claude Code / Lumantir for Claude Code
 
 **PT.** O mundo ao vivo dentro do Claude Code: navios, aviões, guerras, mercados e o que acabou de acontecer.
