@@ -45,7 +45,7 @@ This plugin plugs Claude straight into it. Ask in plain words and Claude answers
 /plugin install lumantir@lumantir
 ```
 
-When installing, paste your Lumantir key (`lum_...`), available at [lumantir.com/en/agente](https://lumantir.com/en/agente/).
+When installing, paste your Lumantir key (`lum_...`), available at [lumantir.com/en/agent](https://lumantir.com/en/agent/).
 
 Using the Claude app instead of Claude Code? Add a custom connector with `https://lumantir.com/mcp`.
 
@@ -53,5 +53,5 @@ Using the Claude app instead of Claude Code? Add a custom connector with `https:
 
 <p align="center">
 <a href="https://lumantir.com">lumantir.com</a> · <a href="https://x.com/Lumantir">X</a> · <a href="https://www.instagram.com/lumantirtech">Instagram</a> · <a href="https://www.youtube.com/@lumantir">YouTube</a><br>
-<a href="https://lumantir.com/en/privacidade">Privacy</a> · <a href="https://lumantir.com/en/agente/#termos">Terms</a> · <a href="mailto:contact@lumantir.com">contact@lumantir.com</a>
+<a href="https://lumantir.com/en/privacy">Privacy</a> · <a href="https://lumantir.com/en/agent/#termos">Terms</a> · <a href="mailto:contact@lumantir.com">contact@lumantir.com</a>
 </p>
